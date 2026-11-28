@@ -16,10 +16,10 @@
 window.SITE_DATA = window.SITE_DATA || {};
 window.SITE_DATA.digest = [
   {
-    sample: true,
-    number: `[Number]`,
-    date: `[Issue date]`,
-    summary: `[One line about this issue.]`,
-    pdf: `assets/digest/sample-issue.pdf`
+    sample: false,
+    number: `1`,
+    date: `2026-11-29`,
+    summary: `A very primitive early galaxy seen by Webb, a chip that makes ultraviolet light, the week's night sky, and three stories from Indian science.`,
+    pdf: `assets/digest/issue-1.pdf`
   }
 ];
