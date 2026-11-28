@@ -1,0 +1,61 @@
+/* Single blog post: post.html?id=... */
+(function () {
+  "use strict";
+  var U = window.Util, posts = (window.SITE_DATA || {}).posts, id = U.param("id");
+  var post = posts && posts.filter(function (p) { return p.id === id; })[0];
+
+  function block(b) {
+    if (typeof b === "string") return b.indexOf("## ") === 0 ? "<h2>" + U.esc(b.slice(3)) + "</h2>" : "<p>" + U.esc(b) + "</p>";
+    if (Array.isArray(b)) return "<ul>" + b.map(function (i) { return "<li>" + U.esc(i) + "</li>"; }).join("") + "</ul>";
+    return figure(b);
+  }
+  function figure(img) {
+    var src = U.safeUrl(img.src);
+    return "<figure>" +
+      (src ? '<img src="' + src + '" alt="' + U.esc(img.alt) + '" loading="lazy" decoding="async">'
+           : '<div class="placeholder">[Image] ' + U.esc(img.alt) + "</div>") +
+      "<figcaption>" + U.esc(img.caption) + (img.credit ? "<span>Credit: " + U.esc(img.credit) + "</span>" : "") + "</figcaption></figure>";
+  }
+  function missing() {
+    var meta = document.createElement("meta"); meta.name = "robots"; meta.content = "noindex"; document.head.appendChild(meta);
+    return '<h1>Post not found</h1><p>This post may have been moved or removed.</p><p><a class="button" href="blog.html">See all posts</a></p>';
+  }
+
+  U.fill("post", posts, function () {
+    if (!post) return missing();
+    document.title = post.title + " | Interesting Sciences";
+    document.querySelector('meta[name="description"]').content = post.summary;
+    var refs = (post.references || []).map(function (r) {
+      var url = U.safeUrl(r.url);
+      return "<li>" + (url ? '<a href="' + url + '">' + U.esc(r.text) + "</a>" : U.esc(r.text)) + "</li>";
+    }).join("");
+    var url = encodeURIComponent(location.href), title = encodeURIComponent(post.title);
+    return '<p class="card-top"><a class="category" href="blog.html?category=' + encodeURIComponent(post.category) + '">' + U.esc(post.category) + "</a>" +
+        (post.sample ? U.SAMPLE : "") + "</p>" +
+      "<h1>" + U.esc(post.title) + "</h1>" +
+      '<p class="byline"><span>By ' + U.esc(post.author) + "</span><span>" + U.formatDate(post.date) + "</span><span>" + U.esc(U.readingTime(post)) + "</span></p>" +
+      (post.cover ? figure(post.cover) : "") +
+      (post.body || []).map(block).join("") +
+      (refs ? '<h2>References</h2><ol class="references">' + refs + "</ol>" : "") +
+      '<section class="share" aria-labelledby="share-title"><h2 id="share-title">Share this post</h2><p class="actions">' +
+        '<a class="button button-outline" href="https://wa.me/?text=' + title + "%20" + url + '">WhatsApp</a>' +
+        '<a class="button button-outline" href="https://x.com/intent/post?text=' + title + "&amp;url=" + url + '">X</a>' +
+        '<button type="button" class="button button-outline" id="copy-link">Copy link</button>' +
+      '</p><p id="share-status" role="status"></p></section>';
+  });
+
+  var copy = document.getElementById("copy-link");
+  if (copy) copy.addEventListener("click", function () {
+    var status = document.getElementById("share-status");
+    function failed() { status.textContent = "The link could not be copied. Copy it from your browser's address bar."; }
+    if (!navigator.clipboard) return failed();
+    navigator.clipboard.writeText(location.href).then(function () { status.textContent = "Link copied."; }, failed);
+  });
+
+  var related = post ? U.newestFirst(posts).filter(function (p) { return p.id !== post.id; })
+    .sort(function (a, b) { return (b.category === post.category) - (a.category === post.category); }).slice(0, 3) : [];
+  if (related.length) {
+    document.getElementById("related-section").hidden = false;
+    U.fill("related", related, function (list) { return list.map(function (p) { return U.postCard(p); }).join(""); });
+  }
+})();

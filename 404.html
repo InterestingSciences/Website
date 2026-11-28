@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <script>
+    /* GitHub shows this page for any missing address, even deep ones, so point links at the site's top folder.
+       If styling is missing on this page, type your site's folder below, for example "/my-site/" or "/". */
+    (function () {
+      var SITE_FOLDER = "";
+      if (location.protocol === "file:") return;
+      var parts = location.pathname.split("/");
+      var base = document.createElement("base");
+      base.href = SITE_FOLDER || (/\.github\.io$/.test(location.hostname) && parts.length > 2 ? "/" + parts[1] + "/" : "/");
+      document.head.appendChild(base);
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelector(".skip-link").href = location.pathname + "#main";
+      });
+    })();
+  </script>
+  <title>Page not found | Interesting Sciences</title>
+  <meta name="description" content="The page you asked for could not be found.">
+  <meta name="theme-color" content="#0B1F4D">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Noto+Sans&family=Noto+Sans+Bengali&family=Noto+Sans+Devanagari&family=Noto+Sans+Gujarati&family=Noto+Sans+Gurmukhi&family=Noto+Sans+Kannada&family=Noto+Sans+Malayalam&family=Noto+Sans+Oriya&family=Noto+Sans+Tamil&family=Noto+Sans+Telugu&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="404">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header" class="site-header">
+    <noscript><div class="wrap"><a href="index.html">Interesting Sciences</a> | <a href="about.html">About</a> | <a href="events.html">Events</a> | <a href="videos.html">Videos</a> | <a href="blog.html">Blog</a> | <a href="digest.html">Weekly Digest</a> | <a href="contact.html">Contact</a> | <a href="join.html">Join Us</a></div></noscript>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="section">
+      <div class="wrap narrow">
+        <h1>Page not found</h1>
+        <p class="lead">There is no page at this address. It may have been moved, or the link may contain a typing mistake.</p>
+        <p class="actions"><a class="button" href="index.html">Go to the Home page</a><a href="blog.html">Read the blog</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/layout.js"></script>
+</body>
+</html>
