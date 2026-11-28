@@ -14,6 +14,6 @@
   });
   U.fill("latest-digest", D.digest, function (issues) {
     var latest = U.newestFirst(issues)[0];
-    return latest ? U.digestButtons(latest, "digest.html#all-issues") : '<p class="empty">The first issue has not been published yet.</p>';
+    return latest ? U.digestButtons(latest, "digest.html#all-issues").replace("Read this issue", "Read latest issue") : '<p class="empty">The first issue has not been published yet.</p>';
   });
 })();

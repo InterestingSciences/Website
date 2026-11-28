@@ -226,7 +226,8 @@ button.button { font: inherit; font-weight: 600; cursor: pointer; }
 .archive li { display: grid; gap: 4px; padding: 18px 0; border-bottom: 1px solid var(--line); }
 .archive p { margin: 0; }
 .archive a { font-weight: 700; font-size: 1.25rem; }
-@media (min-width: 700px) { .archive li { grid-template-columns: 220px 180px 1fr; gap: 24px; align-items: baseline; } }
+@media (min-width: 700px) { .archive li { grid-template-columns: 120px 170px 1fr auto; gap: 24px; align-items: center; } }
+.archive .button { font-size: 1.0625rem; }
 /* Contact form */
 .form { display: grid; gap: 18px; }
 .form .button { justify-self: start; }
