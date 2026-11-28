@@ -1,8 +1,6 @@
 /* Shared helpers for the pages that show content from the data folder. */
 window.Util = (function () {
   "use strict";
-  var DIGEST_SECTIONS = [["topNews", "Top Science News"], ["discovery", "Discovery of the Week"], ["sky", "Sky This Week"],
-                         ["india", "Science from India"], ["community", "Community Highlights"]];
   var SAMPLE = '<span class="sample">Sample</span>';
 
   function esc(text) {
@@ -76,20 +74,16 @@ window.Util = (function () {
         (recording ? '<p class="actions"><a class="button" href="' + recording + '">Watch the recording<span class="visually-hidden">: ' + esc(e.title) + "</span></a></p>" : "") +
       "</div></article>";
   }
-  function issueUrl(d) { return "digest-issue.html?id=" + encodeURIComponent(d.id); }
-  function digestPanel(d, allLink) {
-    return '<article class="digest"><div>' +
-      '<p class="card-top"><strong>Issue ' + esc(d.number) + "</strong><span>" + formatDate(d.date) + "</span>" + (d.sample ? SAMPLE : "") + "</p>" +
-      "<p>" + esc(d.intro) + "</p>" +
-      '<p class="actions"><a class="button" href="' + issueUrl(d) + '">Read this issue</a>' +
-      (allLink ? '<a href="digest.html">All issues</a>' : "") + "</p></div><dl>" +
-      DIGEST_SECTIONS.map(function (s) {
-        var first = (d[s[0]] || [])[0];
-        return "<div><dt>" + s[1] + "</dt><dd>" + (first ? esc(first.headline) : "Nothing this week") + "</dd></div>";
-      }).join("") + "</dl></article>";
+  /* The two Weekly Digest buttons. allHref is where "All issues" leads. */
+  function digestButtons(latest, allHref) {
+    var pdf = safeUrl(latest.pdf);
+    return '<p class="actions digest-actions">' +
+      (pdf ? '<a class="button" href="' + pdf + '">Read this issue<span class="visually-hidden"> (PDF)</span></a>'
+           : '<span>[PDF not added yet]</span>') +
+      '<a class="button button-outline" href="' + allHref + '">All issues</a></p>';
   }
 
-  return { DIGEST_SECTIONS: DIGEST_SECTIONS, SAMPLE: SAMPLE, esc: esc, safeUrl: safeUrl, isDate: isDate, formatDate: formatDate,
+  return { SAMPLE: SAMPLE, esc: esc, safeUrl: safeUrl, isDate: isDate, formatDate: formatDate,
     newestFirst: newestFirst, isUpcoming: isUpcoming, soonestFirst: soonestFirst, fill: fill, param: param, bodyText: bodyText,
-    readingTime: readingTime, postCard: postCard, eventCard: eventCard, issueUrl: issueUrl, digestPanel: digestPanel };
+    readingTime: readingTime, postCard: postCard, eventCard: eventCard, digestButtons: digestButtons };
 })();

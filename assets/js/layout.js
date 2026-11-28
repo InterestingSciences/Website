@@ -5,7 +5,7 @@
   var page = document.body.getAttribute("data-page");
 
   function link(item, cls) {
-    /* "section" marks the menu item while reading a single post or digest issue */
+    /* "section" marks the menu item while reading a single post */
     var section = document.body.getAttribute("data-section");
     var current = item.id === page ? ' aria-current="page"' : item.id === section ? ' aria-current="true"' : "";
     return '<a href="' + item.href + '"' + (cls ? ' class="' + cls + '"' : "") + current + ">" + item.label + "</a>";

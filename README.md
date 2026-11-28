@@ -9,11 +9,12 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build.
     sitemap.xml                               list of pages for search engines
     data/                                     CONTENT YOU EDIT
       posts.js        blog posts
-      digest.js       Weekly Digest issues
+      digest.js       Weekly Digest issues (list of PDFs)
       events.js       events
       team.js         team cards on the About page
     assets/
       images/         logo and photos (blog/, events/, team/)
+      digest/         Weekly Digest PDF files
       css/styles.css  design
       js/config.js    links, email and the Google Form link
       js/             other scripts (the shared header and footer are in layout.js)
@@ -118,12 +119,25 @@ Paste this just below `window.SITE_DATA.posts = [` and change it:
   `cover: { src: `assets/images/blog/photo.jpg`, alt: `...`, credit: `...` },`
 - When you publish real posts, delete the sample blocks.
 
-## Add a Weekly Digest issue (`data/digest.js`)
+## Add a Weekly Digest issue (a PDF)
 
-Copy a whole issue and paste it at the top of the list. Change `id`, `number`, `date` and `intro`,
-set `sample: false`, and fill in the five sections. Every news item needs `sourceName` and
-`sourceUrl` (the original article or official announcement). Previous and next links are made
-for you from the dates. Delete the sample issues when you have a real one.
+1. Save your issue as a PDF, for example `issue-1.pdf`. Keep it small (about 5 MB or less).
+   In your writing app, keep the source links clickable and check them in the finished PDF.
+2. Upload it to the `assets/digest/` folder (**Add file > Upload files**).
+3. In `data/digest.js`, paste this just below `window.SITE_DATA.digest = [`:
+
+```js
+  {
+    sample: false,
+    number: `1`,
+    date: `YYYY-MM-DD`,
+    summary: `One line about this issue.`,
+    pdf: `assets/digest/issue-1.pdf`
+  },
+```
+
+**Read this issue** then opens the newest PDF, and the issue joins the **All issues** list.
+When you publish your first real issue, delete the sample block and `sample-issue.pdf`.
 
 ## Add an event (`data/events.js`)
 
@@ -166,7 +180,7 @@ Copy one line, change the name, role and bio, and optionally set
 
 - The header and footer are written once, in `assets/js/layout.js`. The menu items and social
   links are in `assets/js/config.js`. A few links are also written inside the pages themselves.
-- Blog posts and digest issues share one page each (`post.html`, `digest-issue.html`). So when
-  someone shares a single post on social media, the preview shows general site text rather than
-  that post's title. To list a post or issue for search engines, add its address to `sitemap.xml`.
+- Blog posts share one page (`post.html`). So when someone shares a single post on social media,
+  the preview shows general site text rather than that post's title. To list a post for search
+  engines, add its address to `sitemap.xml`.
 - Pages that show content from `data/` need JavaScript switched on.
