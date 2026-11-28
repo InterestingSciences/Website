@@ -12,7 +12,7 @@ body { margin: 0; font-family: var(--font); font-size: 1.125rem; line-height: 1.
 img, svg, iframe { max-width: 100%; }
 h1, h2, h3 { color: var(--navy); line-height: 1.2; margin: 0 0 .5em; text-wrap: balance; }
 h2 { font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.125rem); }
-h3 { font-size: 1.3rem; }
+h3 { font-size: 1.3rem ; }
 p { margin: 0 0 1rem; }
 a { color: var(--green); text-underline-offset: .18em; }
 a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
