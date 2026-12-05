@@ -21,5 +21,12 @@ window.SITE_DATA.digest = [
     date: `2026-11-29`,
     summary: `A very primitive early galaxy seen by Webb, a chip that makes ultraviolet light, the week's night sky, and three stories from Indian science.`,
     pdf: `assets/digest/issue-1.pdf`
+  },
+  {
+    sample: false,
+    number: `2`,
+    date: `2026-12-06`,
+    summary: `Bennu asteroid phosphorus, Europe's summer costs, Kuno cheetah cubs and this week's sky from India.`,
+    pdf: `assets/digest/issue-1.pdf`
   }
 ];
