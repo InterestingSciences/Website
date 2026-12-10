@@ -64,13 +64,16 @@ window.Util = (function () {
       return '<figure><a href="' + safeUrl(p.src) + '"><img src="' + safeUrl(p.src) + '" alt="' + esc(p.alt) + '" width="320" height="240" loading="lazy" decoding="async"></a>' +
              (p.credit ? "<figcaption>" + esc(p.credit) + "</figcaption>" : "") + "</figure>";
     }).join("");
-    var recording = safeUrl(e.recordingUrl);
+    var upcoming = isUpcoming(e);
+    var live = upcoming ? safeUrl(e.liveUrl) : "";
+    var recording = safeUrl(e.recordingUrl) || (!upcoming ? safeUrl(e.liveUrl) : "");
     return '<article class="event" id="' + esc(e.id) + '">' +
       '<div class="event-date"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>' +
         "<p><strong>" + formatDate(e.date) + "</strong>" + (e.time ? "<span>" + esc(e.time) + "</span>" : "") + "</p></div>" +
       "<div><h3>" + esc(e.title) + "</h3><p>" + esc(e.description) + "</p>" +
         (e.place ? '<p class="muted">' + esc(e.place) + "</p>" : "") +
         (photos ? '<div class="photos">' + photos + "</div>" : "") +
+        (live ? '<p class="actions"><a class="button" href="' + live + '">Watch live on YouTube<span class="visually-hidden">: ' + esc(e.title) + "</span></a></p>" : "") +
         (recording ? '<p class="actions"><a class="button" href="' + recording + '">Watch the recording<span class="visually-hidden">: ' + esc(e.title) + "</span></a></p>" : "") +
       "</div></article>";
   }
