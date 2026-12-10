@@ -32,7 +32,7 @@ window.SITE_DATA.posts = [
     category: `Physics`,
     readingTime: `6 min read`,
     summary: `Ten people received the 2026 Nobel Prizes. Here is what each prize recognises, explained in plain language, from neutrinos caught in Antarctic ice to the economics of steadier prices.`,
-    cover: null,
+    cover: { src: `assets/images/blog/nobel-2026/nobel-10-poster.jpg`, alt: `Poster titled Nobel Ten for 2026, showing the ten 2026 Nobel laureates with the prize citations for Physics, Chemistry, Medicine, Economics, Literature and Peace`, credit: `Interesting Sciences poster. Portraits: [add credit]` },
     body: [
       `Every year on 10 December, the anniversary of Alfred Nobel's death in 1896, the Nobel Prize award ceremony is held in Stockholm, and the Peace Prize is presented in Oslo. In 2026, ten laureates share six prizes. A full prize is worth SEK 12 million, and it is divided when more than one person shares it. This post explains, in plain language, what each prize recognises.`,
       `## Physics: catching ghost particles in Antarctic ice`,
