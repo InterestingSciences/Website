@@ -7,7 +7,17 @@
   function block(b) {
     if (typeof b === "string") return b.indexOf("## ") === 0 ? "<h2>" + U.esc(b.slice(3)) + "</h2>" : "<p>" + U.esc(b) + "</p>";
     if (Array.isArray(b)) return "<ul>" + b.map(function (i) { return "<li>" + U.esc(i) + "</li>"; }).join("") + "</ul>";
+    if (b.gallery) return gallery(b.gallery);
     return figure(b);
+  }
+  /* A row of small portraits, each with its name and credit */
+  function gallery(items) {
+    return '<div class="gallery">' + items.map(function (img) {
+      var src = U.safeUrl(img.src);
+      return "<figure>" + (src ? '<img src="' + src + '" alt="' + U.esc(img.alt) + '" loading="lazy" decoding="async">'
+                               : '<div class="placeholder">[Image]</div>') +
+        "<figcaption>" + U.esc(img.caption) + (img.credit ? "<span>Credit: " + U.esc(img.credit) + "</span>" : "") + "</figcaption></figure>";
+    }).join("") + "</div>";
   }
   function figure(img) {
     var src = U.safeUrl(img.src);
