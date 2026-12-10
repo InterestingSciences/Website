@@ -38,24 +38,24 @@ window.SITE_DATA.posts = [
       `## Physics: catching ghost particles in Antarctic ice`,
       `The Nobel Prize in Physics 2026 went to Francis Halzen, in full, "for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin".`,
       { gallery: [
-        { src: `assets/images/blog/nobel-2026/halzen.jpg`, alt: `Portrait of Francis Halzen`, caption: `Francis Halzen`, credit: `[Add image source and credit]` }
+        { src: `assets/images/blog/nobel-2026/halzen.jpg`, alt: `Portrait of Francis Halzen`, caption: `Francis Halzen`, credit: `` }
       ] },
       `Neutrinos are particles with no electric charge and a tiny mass. They rarely interact with ordinary matter, so they travel across the universe almost undisturbed. Because they pass through nearly everything, catching even a few needs an enormous volume of clear material. Halzen proposed using a cubic kilometre of deep, clear ice at the South Pole, with thousands of light sensors buried beneath the surface. When a rare high-energy neutrino hits an atomic nucleus in the ice, it produces a faint flash of blue light, which the sensors turn into electrical signals.`,
       `The result is a new way of looking at the sky. Unlike light, neutrinos are not blocked by dust or matter, so they can carry news from regions near supermassive black holes and active galaxies, such as NGC 1068.`,
       `## Chemistry: molecules that copy themselves`,
       `Henri B. Kagan and Kenso Soai share the Nobel Prize in Chemistry 2026, half each, "for the discovery of non-linear effects and autocatalysis in asymmetric organic synthesis".`,
       { gallery: [
-        { src: `assets/images/blog/nobel-2026/kagan.jpg`, alt: `Portrait of Henri B. Kagan`, caption: `Henri B. Kagan`, credit: `[Add image source and credit]` },
-        { src: `assets/images/blog/nobel-2026/soai.jpg`, alt: `Portrait of Kenso Soai`, caption: `Kenso Soai`, credit: `[Add image source and credit]` }
+        { src: `assets/images/blog/nobel-2026/kagan.jpg`, alt: `Portrait of Henri B. Kagan`, caption: `Henri B. Kagan`, credit: `` },
+        { src: `assets/images/blog/nobel-2026/soai.jpg`, alt: `Portrait of Kenso Soai`, caption: `Kenso Soai`, credit: `` }
       ] },
       `Many molecules exist in two forms that are mirror images of each other, like a left and a right hand. This property is called chirality. Ordinary chemical reactions make an equal mix of both forms, yet living things use almost only one form. In 1986, Kagan found non-linear effects: a catalyst containing only a small excess of one form produced a product with a much larger excess than expected. In 1995, Soai discovered a reaction in which the product acts as its own catalyst. It speeds up the making of more copies of itself and holds back its mirror image. Starting from a tiny imbalance, the reaction can amplify one form until it makes up over 99.5% of the product.`,
       `This matters for medicine, because the two mirror forms of a drug can act very differently in the body. It also offers a clue to how the single handedness of life could have arisen.`,
       `## Physiology or Medicine: switching on brain cells with light`,
       `Karl Deisseroth, Peter Hegemann and Georg Nagel share the Nobel Prize in Physiology or Medicine 2026, one third each, "for their discoveries concerning light-gated ion channels and optogenetics".`,
       { gallery: [
-        { src: `assets/images/blog/nobel-2026/deisseroth.jpg`, alt: `Portrait of Karl Deisseroth`, caption: `Karl Deisseroth`, credit: `[Add image source and credit]` },
-        { src: `assets/images/blog/nobel-2026/hegemann.jpg`, alt: `Portrait of Peter Hegemann`, caption: `Peter Hegemann`, credit: `[Add image source and credit]` },
-        { src: `assets/images/blog/nobel-2026/nagel.jpg`, alt: `Portrait of Georg Nagel`, caption: `Georg Nagel`, credit: `[Add image source and credit]` }
+        { src: `assets/images/blog/nobel-2026/deisseroth.jpg`, alt: `Portrait of Karl Deisseroth`, caption: `Karl Deisseroth`, credit: `` },
+        { src: `assets/images/blog/nobel-2026/hegemann.jpg`, alt: `Portrait of Peter Hegemann`, caption: `Peter Hegemann`, credit: `` },
+        { src: `assets/images/blog/nobel-2026/nagel.jpg`, alt: `Portrait of Georg Nagel`, caption: `Georg Nagel`, credit: `` }
       ] },
       `Nerve cells communicate with electrical impulses, which arise when charged particles called ions flow through tiny pores in the cell membrane, known as ion channels. While studying how the green alga Chlamydomonas reinhardtii swims towards light, Hegemann and Nagel discovered light-activated proteins called channelrhodopsins. When blue light hits one, it opens a pore and lets ions rush in. In 2003, they placed the gene into frog egg cells and showed that light alone could trigger electrical currents in cells that are not algae.`,
       `Deisseroth then moved the gene into mammalian nerve cells. In 2005, pulses of blue light fired signals in cultured rat neurons, and in 2007 thin optical fibres were used to control specific brain circuits and behaviour in living mice. The method is called optogenetics. It lets scientists find which cells govern memory, movement, fear and appetite. Researchers are also using it in efforts to restore vision and to improve cochlear implants.`,
@@ -63,16 +63,16 @@ window.SITE_DATA.posts = [
       `## Economic Sciences: how economies can be steadied`,
       `Robert E. Hall and Michael Woodford share the Prize in Economic Sciences in Memory of Alfred Nobel 2026, half each, "for microeconomic foundations of macroeconomic stabilisation".`,
       { gallery: [
-        { src: `assets/images/blog/nobel-2026/hall.jpg`, alt: `Portrait of Robert E. Hall`, caption: `Robert E. Hall`, credit: `[Add image source and credit]` },
-        { src: `assets/images/blog/nobel-2026/woodford.jpg`, alt: `Portrait of Michael Woodford`, caption: `Michael Woodford`, credit: `[Add image source and credit]` }
+        { src: `assets/images/blog/nobel-2026/hall.jpg`, alt: `Portrait of Robert E. Hall`, caption: `Robert E. Hall`, credit: `` },
+        { src: `assets/images/blog/nobel-2026/woodford.jpg`, alt: `Portrait of Michael Woodford`, caption: `Michael Woodford`, credit: `` }
       ] },
       `Macroeconomics studies how a whole economy grows, slows down or faces rising prices. Stabilisation policy means actions such as central bank interest-rate decisions that aim to smooth out booms and recessions. In the 1970s, older models failed because they relied on past statistical patterns and did not account for how households and businesses actually make choices. In 1978, Hall showed that forward-looking households base their spending on what they expect their future income to be, so their spending changes unpredictably only when unexpected news arrives. Woodford later combined this with how firms set prices and adjust production, creating tractable New Keynesian models. These models show how central banks can steady inflation and employment by managing interest rates and clearly explaining their future plans.`,
       `This prize was not in Alfred Nobel's will. It was established in 1968 by Sweden's central bank, Sveriges Riksbank, and first awarded in 1969.`,
       `## Literature and Peace`,
       `The Nobel Prize in Literature 2026 was awarded to the Canadian poet and classicist Anne Carson "for her bold and inventive oeuvre that, in playful dialogue with the classical tradition, has created new forms for contemporary literature". Her work blends poetry, essays, translation and verse novels, rooted in ancient Greek texts, and includes Autobiography of Red, Nox and Wrong Norma. Asked how she begins writing, she said: "I start in the middle."`,
       { gallery: [
-        { src: `assets/images/blog/nobel-2026/carson.jpg`, alt: `Portrait of Anne Carson`, caption: `Anne Carson`, credit: `[Add image source and credit]` },
-        { src: `assets/images/blog/nobel-2026/pillay.jpg`, alt: `Portrait of Navanethem "Navi" Pillay`, caption: `Navanethem "Navi" Pillay`, credit: `[Add image source and credit]` }
+        { src: `assets/images/blog/nobel-2026/carson.jpg`, alt: `Portrait of Anne Carson`, caption: `Anne Carson`, credit: `` },
+        { src: `assets/images/blog/nobel-2026/pillay.jpg`, alt: `Portrait of Navanethem "Navi" Pillay`, caption: `Navanethem "Navi" Pillay`, credit: `` }
       ] },
       `The Nobel Peace Prize 2026 went to Navanethem "Navi" Pillay "for her efforts to promote peace and international law". Born in Durban, South Africa, she is an international jurist who has served in major human rights and legal institutions. After the announcement she said: "I know it's a personal award, but for me, it's for all the institutions I served on as well, all the people I worked for."`,
       `## A wider view`,
