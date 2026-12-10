@@ -8,8 +8,9 @@
 
    id           short unique name, lowercase with hyphens
    date         `YYYY-MM-DD` (for example `2027-01-31`) or `[Event date]`
-   when         `upcoming` or `past`. Only used while date is a placeholder;
-                with a real date, the site works this out by itself.
+   when         `upcoming` or `past`. With a real date, an event moves to Past
+                events by itself the day after its date. To move it earlier
+                (for example, as soon as a live stream ends), write `past`.
    photos       [] for none, or:
                 [ { src: `assets/images/events/photo-1.jpg`, alt: `What the photo shows`, credit: `Photographer` } ]
    liveUrl      link to watch live (shown on upcoming events), or `` if none
@@ -21,13 +22,13 @@ window.SITE_DATA.events = [
     id: `nobel-prize-award-ceremony-2026`,
     title: `Nobel Prize Award Ceremony 2026: Live Stream`,
     date: `2026-12-10`,
-    when: `upcoming`,
+    when: `past`,
     time: `8:15 PM IST`,
     place: `Online, on the Interesting Sciences YouTube channel`,
-    description: `Watch the Nobel Prize Award Ceremony 2026 live with Interesting Sciences on YouTube.`,
+    description: `Interesting Sciences streamed the Nobel Prize Award Ceremony 2026 live on YouTube.`,
     photos: [],
-    liveUrl: `https://youtube.com/live/HUM-K0qFB88`,   /* link to watch live; kept after the event as the recording */
-    recordingUrl: ``
+    liveUrl: ``,
+    recordingUrl: `https://youtube.com/live/HUM-K0qFB88`
   },
   {
     id: `total-solar-eclipse-2026`,

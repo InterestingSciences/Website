@@ -28,7 +28,10 @@ window.Util = (function () {
     });
   }
   function today() { return new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" }); }
-  function isUpcoming(event) { return isDate(event.date) ? event.date >= today() : event.when === "upcoming"; }
+  function isUpcoming(event) {
+    if (event.when === "past") return false;   /* `past` always wins, so you can move an event as soon as it ends */
+    return isDate(event.date) ? event.date >= today() : event.when === "upcoming";
+  }
   function soonestFirst(a, b) { return (isDate(a.date) ? a.date : "9999").localeCompare(isDate(b.date) ? b.date : "9999"); }
 
   /* Puts content into the element with this id, or explains what went wrong. */
@@ -50,7 +53,7 @@ window.Util = (function () {
   function postCard(p, heading) {
     var h = heading || "h3", cover = p.cover && safeUrl(p.cover.src);
     return '<article class="card">' +
-      (cover ? '<img class="cover" src="' + cover + '" alt="' + esc(p.cover.alt) + '" width="640" height="360" loading="lazy" decoding="async">' : "") +
+      (cover ? '<img class="cover" src="' + cover + '" alt="' + esc(p.cover.alt) + '" width="640" height="427" loading="lazy" decoding="async">' : "") +
       '<p class="card-top"><span class="category">' + esc(p.category) + "</span>" + (p.sample ? SAMPLE : "") + "</p>" +
       "<" + h + ' class="card-title"><a href="post.html?id=' + encodeURIComponent(p.id) + '">' + esc(p.title) + "</a></" + h + ">" +
       "<p>" + esc(p.summary) + "</p>" +
