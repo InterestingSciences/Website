@@ -32,9 +32,10 @@ window.SITE_DATA.posts = [
     category: `Astronomy`,
     readingTime: `6 min read`,
     summary: `The Geminids peak on the nights of 13 to 14 and 14 to 15 December 2026, with a thin crescent Moon that sets early. Here is when to look, what you will really see, and how to photograph it.`,
-    cover: null,
+    cover: { src: `assets/images/blog/geminid-2026/cover.jpg`, alt: `Bright Geminid meteors streaking across a dark star-filled sky above a rural horizon`, credit: `AI-generated illustration` },
     body: [
       `Every December, the night sky puts on one of its best shows of the year: the Geminid meteor shower. It is described by both the International Meteor Organization (IMO) and the American Meteor Society as the most dependable, highest-rate annual meteor shower. In 2026 the timing is good, because the Moon is a thin crescent that sets early in the evening and leaves the rest of the night dark.`,
+      { src: `assets/images/blog/geminid-2026/meteors-sky.jpg`, alt: `Several Geminid meteors streaking across a dark star-filled sky above a quiet horizon`, caption: `Multiple Geminid meteors streak across a dark December sky.`, credit: `AI-generated illustration` },
       `## Quick facts`,
       [
         `Active dates: 4 to 20 December 2026`,
@@ -50,10 +51,13 @@ window.SITE_DATA.posts = [
       `The IMO predicts the maximum at about 14:00 UTC on Monday 14 December. In India that is 7:30 PM IST, which falls in the evening, before Gemini is high in the sky. This is not a problem. The Geminids do not spike and fade within minutes. Earth passes through a broad stream of debris, and the peak lasts around 10 to 12 hours, so both the night of Sunday 13 to Monday 14 December and the night of Monday 14 to Tuesday 15 December are good. The first night has the earlier moonset. The second remains busy after the maximum. Pick whichever night has the clearer sky near you.`,
       `## Why 2026 is a good year`,
       `Moonlight is the biggest enemy of meteor watching. The New Moon was on 9 December, so during the peak the Moon is a waxing crescent, roughly 12 to 20 per cent lit. Across India it sets at about 9 PM IST on 13 December and roughly an hour later on 14 December. The exact time depends on your city, so check a local moonrise and moonset table. After moonset the sky stays dark until dawn.`,
+      { src: `assets/images/blog/geminid-2026/crescent-moon.jpg`, alt: `Thin crescent Moon low above a dark western horizon at twilight`, caption: `A slender crescent Moon sets early, leaving the peak hours dark.`, credit: `AI-generated illustration` },
       `## A shower from an asteroid`,
       `Most meteor showers come from comets, which shed dust and ice as they near the Sun. The Geminids are different. Their parent is 3200 Phaethon, a rocky object about 5.8 km wide, discovered in October 1983 by NASA's Infrared Astronomical Satellite (IRAS). It is classed as an Apollo asteroid and follows a 524-day orbit that takes it to about 20.9 million km from the Sun, well inside the orbit of Mercury.`,
+      { src: `assets/images/blog/geminid-2026/phaethon.jpg`, alt: `Rocky asteroid 3200 Phaethon lit by the Sun while shedding dust and gas`, caption: `Artist concept of the sun-grazing asteroid 3200 Phaethon.`, credit: `AI-generated illustration` },
       `The heat at that distance cracks and crumbles its surface. NASA's STEREO and SOHO spacecraft also saw Phaethon grow a faint tail near the Sun, which turned out to be made of sodium gas rather than ordinary ice and dust. This is why Phaethon is sometimes called a "rock comet". Japan's planned DESTINY+ mission aims to study it up close.`,
       `The shower has also changed over time. It was first recorded in the mid-1800s as a weak shower of about 10 to 20 meteors an hour. The pull of Jupiter has since moved the debris stream closer to Earth's orbit, and the shower has become much stronger.`,
+      { src: `assets/images/blog/geminid-2026/earth-debris.jpg`, alt: `Orbital view of Earth's night side passing through a stream of tiny meteoroids`, caption: `Every December, Earth crosses Phaethon's debris stream. Artist concept.`, credit: `AI-generated illustration` },
       `## What will you really see?`,
       `You may read that the Geminids give "150 meteors an hour". That number is the Zenithal Hourly Rate (ZHR). It is a standard measure that assumes perfectly dark skies and a radiant directly overhead. In 2026, only observers near Hawaii have the radiant at the zenith at the time of maximum. For most people, NASA gives a realistic peak rate of 40 to 50 meteors an hour under dark skies, which is still almost one a minute. From a light-polluted suburb, expect roughly 15 to 30 an hour. In a bright city centre you may see only the brightest few.`,
       `Geminids enter the atmosphere at about 35 km/s, around half the speed of the Perseids. Their grains are denser than comet dust, so they travel deeper and often make bright fireballs. Colours depend on what is burning up and on the air around it:`,
@@ -62,8 +66,10 @@ window.SITE_DATA.posts = [
         `Green: linked to magnesium`,
         `Orange or faint red: linked to heated nitrogen and oxygen in the air`
       ],
+      { src: `assets/images/blog/geminid-2026/fireball.jpg`, alt: `Bright Geminid fireball leaving a green and orange trail across a starry winter sky`, caption: `Dense rocky grains can make vivid green and gold fireballs.`, credit: `AI-generated illustration` },
       `## Where to look`,
       `If you trace the meteors backwards, their paths meet near the bright star Castor in the constellation Gemini, the Twins. This point is called the radiant. In mid-December Gemini rises in the north-east soon after sunset, climbs through the evening, and is almost overhead at about 2:00 AM from India and other northern mid-latitudes. From the Southern Hemisphere Gemini stays lower toward the northern horizon, so the rate is lower, roughly one-third to one-half of what northern observers see, but the show is still worth watching after midnight.`,
+      { src: `assets/images/blog/geminid-2026/gemini-radiant.jpg`, alt: `Winter starfield looking east-north-east where the constellation Gemini rises`, caption: `Meteors appear to radiate from near Castor in Gemini. Not an exact star chart.`, credit: `AI-generated illustration` },
       `You do not need to stare at the radiant. Meteors close to it look short because they are coming almost straight at you. Looking about 45 degrees away gives longer streaks.`,
       `## How to watch`,
       `You do not need a telescope or binoculars. They narrow your field of view, and your eyes are the best wide-angle instrument for this.`,
@@ -73,12 +79,14 @@ window.SITE_DATA.posts = [
         `Lie back on a reclining chair, mat or blanket. Neck strain ends more sessions than cold does.`,
         `Dress warmer than you think. Sitting still at 2:00 AM feels colder than walking. Carry layers, a hot drink and a red-light torch.`
       ],
+      { src: `assets/images/blog/geminid-2026/stargazers.jpg`, alt: `Two stargazers in blankets on reclining chairs watching meteors under a dark sky`, caption: `Reclining chairs, warm layers and red light make long viewing easy.`, credit: `AI-generated illustration` },
       `## Photographing the Geminids`,
       `Photography is a numbers game, so take many frames and expect to catch only some meteors. Use a sturdy tripod and aim wide.`,
       [
         `DSLR or mirrorless: a wide, fast lens (14 to 24 mm at f/1.4 to f/2.8), manual focus set to infinity on a bright star or planet, ISO 1600 to 3200, and continuous 10 to 15 second exposures with an intervalometer.`,
         `Smartphone: put it on a tripod, use Night or Pro mode, set focus to infinity, use ISO 800 to 1600, and run 10 to 20 second exposures on a repeating timer.`
       ],
+      { src: `assets/images/blog/geminid-2026/camera-tripod.jpg`, alt: `Camera on a tripod aimed at a starry night sky while capturing a Geminid meteor`, caption: `A wide-angle lens on a sturdy tripod is all you need to photograph meteors.`, credit: `AI-generated illustration` },
       `## Frequently asked questions`,
       `Which night is better, 13 to 14 or 14 to 15 December? Both are good. The first has the earlier moonset and catches the rise toward the maximum. The second is still active after the 14:00 UTC maximum. Choose the one with clearer weather.`,
       `Can I see the Geminids from a city? The brightest meteors and fireballs can be seen from a dark rooftop or park away from direct street lights, but light pollution hides many of the fainter ones. Even a short drive out of town helps a lot.`,
