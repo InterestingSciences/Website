@@ -28,7 +28,7 @@ window.SITE_DATA.events = [
     time: `Night of 13 to 14 December, best from 10 PM to 4 AM`,
     place: `Wherever you are. Find a dark spot outdoors and look up.`,
     description: `The Geminid meteor shower peaks on the nights of 13 to 14 and 14 to 15 December 2026. This is not a live stream or a meeting: we invite everyone in the community to watch the sky from their own place and share what they see with us. A thin crescent Moon sets early, so the sky stays dark. No telescope is needed.`,
-    flyer: { src: assets/images/events/geminid-flyer.png``, alt: `Flyer: Look up! The Geminids are here! Peak nights 13-14 and 14-15 December` },
+    flyer: { src: `assets/images/events/geminid-flyer.png`, alt: `Flyer: Look up! The Geminids are here! Peak nights 13-14 and 14-15 December` },
     photos: [],
     moreUrl: `post.html?id=geminid-meteor-shower-2026`,
     liveUrl: ``,
