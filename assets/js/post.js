@@ -4,6 +4,20 @@
   var U = window.Util, posts = (window.SITE_DATA || {}).posts, id = U.param("id");
   var post = posts && posts.filter(function (p) { return p.id === id; })[0];
 
+  /* Posters shown exactly as they are (no cropping) at the very top of a post.
+     To add one to another post: add a line  "post-id": { src, alt, w, h }  */
+  var POSTERS = {
+    "geminid-meteor-shower-2026": {
+      src: "assets/images/blog/geminid-2026/poster.png",
+      alt: "Poster: A Night of Stars, Science & Discovery. Geminid Meteor Shower, 14 December 2026, 8:00 PM onwards, PM SHRI Jawahar Navodaya Vidyalaya, Samiti, Dehgam, Gujarat.",
+      w: 1448, h: 1086
+    }
+  };
+  function poster(p) {
+    var src = U.safeUrl(p.src);
+    return src ? '<figure class="poster"><a href="' + src + '"><img src="' + src + '" alt="' + U.esc(p.alt) + '" width="' + p.w + '" height="' + p.h + '" decoding="async"></a></figure>' : "";
+  }
+
   function block(b) {
     if (typeof b === "string") return b.indexOf("## ") === 0 ? "<h2>" + U.esc(b.slice(3)) + "</h2>" : "<p>" + U.esc(b) + "</p>";
     if (Array.isArray(b)) return "<ul>" + b.map(function (i) { return "<li>" + U.esc(i) + "</li>"; }).join("") + "</ul>";
@@ -44,6 +58,7 @@
         (post.sample ? U.SAMPLE : "") + "</p>" +
       "<h1>" + U.esc(post.title) + "</h1>" +
       '<p class="byline"><span>By ' + U.esc(post.author) + "</span><span>" + U.formatDate(post.date) + "</span><span>" + U.esc(U.readingTime(post)) + "</span></p>" +
+      (POSTERS[post.id] ? poster(POSTERS[post.id]) : "") +
       (post.cover ? figure(post.cover) : "") +
       (post.body || []).map(block).join("") +
       (refs ? '<h2>References</h2><ol class="references">' + refs + "</ol>" : "") +
