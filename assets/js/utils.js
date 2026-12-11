@@ -70,14 +70,19 @@ window.Util = (function () {
     var upcoming = isUpcoming(e);
     var live = upcoming ? safeUrl(e.liveUrl) : "";
     var recording = safeUrl(e.recordingUrl) || (!upcoming ? safeUrl(e.liveUrl) : "");
+    var more = safeUrl(e.moreUrl);
+    var flyerSrc = e.flyer && safeUrl(e.flyer.src);
+    var flyer = flyerSrc ? '<figure class="flyer"><a href="' + flyerSrc + '"><img src="' + flyerSrc + '" alt="' + esc(e.flyer.alt) + '" width="480" height="480" loading="lazy" decoding="async"></a></figure>' : "";
     return '<article class="event" id="' + esc(e.id) + '">' +
       '<div class="event-date"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>' +
         "<p><strong>" + formatDate(e.date) + "</strong>" + (e.time ? "<span>" + esc(e.time) + "</span>" : "") + "</p></div>" +
       "<div><h3>" + esc(e.title) + "</h3><p>" + esc(e.description) + "</p>" +
         (e.place ? '<p class="muted">' + esc(e.place) + "</p>" : "") +
+        flyer +
         (photos ? '<div class="photos">' + photos + "</div>" : "") +
         (live ? '<p class="actions"><a class="button" href="' + live + '">Watch live on YouTube<span class="visually-hidden">: ' + esc(e.title) + "</span></a></p>" : "") +
         (recording ? '<p class="actions"><a class="button" href="' + recording + '">Watch the recording<span class="visually-hidden">: ' + esc(e.title) + "</span></a></p>" : "") +
+        (more ? '<p class="actions"><a class="button button-outline" href="' + more + '">Read more<span class="visually-hidden">: ' + esc(e.title) + "</span></a></p>" : "") +
       "</div></article>";
   }
   /* The two Weekly Digest buttons. allHref is where "All issues" leads. */

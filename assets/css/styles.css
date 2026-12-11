@@ -182,6 +182,8 @@ main:focus { outline: none; }
 /* Events */
 .event h3 { margin-top: 0; }
 .event .actions { margin-top: 1rem; }
+.flyer { margin: 16px 0 0; max-width: 420px; }
+.flyer img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
 .photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin-top: 16px; }
 .photos figure { margin: 0; }
 .photos img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }

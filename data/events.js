@@ -13,11 +13,27 @@
                 (for example, as soon as a live stream ends), write `past`.
    photos       [] for none, or:
                 [ { src: `assets/images/events/photo-1.jpg`, alt: `What the photo shows`, credit: `Photographer` } ]
+   flyer        { src: `assets/images/events/flyer.jpg`, alt: `What the flyer says` } or leave src empty
+   moreUrl      link for a "Read more" button (for example a blog post), or `` if none
    liveUrl      link to watch live (shown on upcoming events), or `` if none
    recordingUrl full link to the recording, or `` if there is none
    ===================================================================== */
 window.SITE_DATA = window.SITE_DATA || {};
 window.SITE_DATA.events = [
+  {
+    id: `geminid-watch-night-2026`,
+    title: `Geminid Watch Night: watch from wherever you are`,
+    date: `2026-12-13`,
+    when: `upcoming`,
+    time: `Night of 13 to 14 December, best from 10 PM to 4 AM`,
+    place: `Wherever you are. Find a dark spot outdoors and look up.`,
+    description: `The Geminid meteor shower peaks on the nights of 13 to 14 and 14 to 15 December 2026. This is not a live stream or a meeting: we invite everyone in the community to watch the sky from their own place and share what they see with us. A thin crescent Moon sets early, so the sky stays dark. No telescope is needed.`,
+    flyer: { src: assets/images/events/geminid-flyer.png``, alt: `Flyer: Look up! The Geminids are here! Peak nights 13-14 and 14-15 December` },
+    photos: [],
+    moreUrl: `post.html?id=geminid-meteor-shower-2026`,
+    liveUrl: ``,
+    recordingUrl: ``
+  },
   {
     id: `nobel-prize-award-ceremony-2026`,
     title: `Nobel Prize Award Ceremony 2026: Live Stream`,
