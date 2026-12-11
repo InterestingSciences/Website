@@ -22,7 +22,7 @@
   function figure(img) {
     var src = U.safeUrl(img.src);
     return "<figure>" +
-      (src ? '<img src="' + src + '" alt="' + U.esc(img.alt) + '" loading="lazy" decoding="async">'
+      (src ? '<a href="' + src + '"><img src="' + src + '" alt="' + U.esc(img.alt) + '" loading="lazy" decoding="async"></a>'
            : '<div class="placeholder">[Image] ' + U.esc(img.alt) + "</div>") +
       "<figcaption>" + U.esc(img.caption) + (img.credit ? "<span>Credit: " + U.esc(img.credit) + "</span>" : "") + "</figcaption></figure>";
   }

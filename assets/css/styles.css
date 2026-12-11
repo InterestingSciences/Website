@@ -203,7 +203,7 @@ textarea { resize: vertical; }
 .chips button { min-height: 44px; padding: 6px 16px; font: inherit; font-size: 1.0625rem; color: var(--navy); background: var(--white); border: 1px solid #77829A; border-radius: 22px; cursor: pointer; }
 .chips button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--white); }
 .cards.grid-auto { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
-.card .cover { width: calc(100% + 48px); max-width: none; margin: -24px -24px 20px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 5px 5px 0 0; }
+.card .cover { width: calc(100% + 48px); max-width: none; margin: -24px -24px 20px; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 5px 5px 0 0; }
 
 /* Article */
 .article { padding-block: 40px 64px; }
@@ -229,7 +229,7 @@ button.button { font: inherit; font-weight: 600; cursor: pointer; }
 .archive li { display: grid; gap: 4px; padding: 18px 0; border-bottom: 1px solid var(--line); }
 .archive p { margin: 0; }
 .archive a { font-weight: 700; font-size: 1.25rem; }
-@media (min-width: 700px) { .archive li { grid-template-columns: 220px 180px 1fr; gap: 24px; align-items: baseline; } }
+@media (min-width: 700px) { .archive li { grid-template-columns: 120px 170px 1fr auto; gap: 24px; align-items: baseline; } }
 /* Contact form */
 .form { display: grid; gap: 18px; }
 .form .button { justify-self: start; }
