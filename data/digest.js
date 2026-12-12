@@ -27,6 +27,13 @@ window.SITE_DATA.digest = [
     number: `2`,
     date: `2026-12-06`,
     summary: `Bennu asteroid phosphorus, Europe's summer costs, Kuno cheetah cubs and this week's sky from India.`,
-    pdf: `assets/digest/issue-1.pdf`
+    pdf: `assets/digest/issue-2.pdf`
+  },
+  {
+    sample: false,
+    number: `3`,
+    date: `2026-12-13`,
+    summary: `Two spacecraft at Mercury, Roman telescope in orbit, deep-sea volcanic rocks, and the Geminids.`,
+    pdf: `assets/digest/issue-3.pdf`
   }
 ];
