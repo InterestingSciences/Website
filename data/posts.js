@@ -24,6 +24,100 @@
 window.SITE_DATA = window.SITE_DATA || {};
 window.SITE_DATA.posts = [
   {
+    id: `winter-solstice-moon-pleiades-2026`,
+    sample: false,
+    title: `Winter solstice 2026 and the Moon meets the Pleiades: a guide for India`,
+    author: `Interesting Sciences`,
+    date: `2026-12-13`,
+    category: `Astronomy`,
+    readingTime: `8 min read`,
+    summary: `The shortest day of the year arrives on 21 to 22 December 2026, just as a bright Moon passes close to the Pleiades. Here is what is happening, how to watch from India, and five simple activities to try.`,
+    cover: { src: `assets/images/blog/solstice-2026/cover.png`, alt: `A bright gibbous Moon close to the faint Pleiades star cluster in a clear winter evening sky`, credit: `AI-generated illustration` },
+    body: [
+      `On 21 December 2026, India has some of the shortest daylight of the year, and that night a bright, almost full Moon passes close to the Pleiades star cluster. One event is about Earth's tilt, the other is about the night sky. Together they are a good reason to step outside for a lesson in astronomy.`,
+      `## Quick facts`,
+      [
+        `Winter solstice moment: 21 December 2026 at 20:50 UTC, which is 2:20 AM IST on 22 December`,
+        `Shortest day in India: around 21 to 22 December`,
+        `Moon: waxing gibbous, about 92 per cent lit. The Full Moon follows on 24 December`,
+        `Moon and Pleiades: closest approach, as seen from the centre of Earth, on 21 December at 11:53 UTC (5:23 PM IST), about 0°56′ apart`,
+        `Best time to look from India: after dark on 21 December, about 7:30 to 11:30 PM IST`,
+        `What you need: your eyes, and binoculars if you have them`
+      ],
+      `## The solstice is a moment, not a whole day`,
+      `Astronomers define the December solstice as the instant when the Sun reaches its southernmost point in the sky and Earth's North Pole is tilted as far away from the Sun as it ever gets. In 2026 that instant is 20:50 UTC on 21 December. India is 5 hours 30 minutes ahead of UTC, so here it falls at 2:20 AM on 22 December. The shortest day in India is therefore the one around that moment, 21 to 22 December.`,
+      `At that instant the Sun is directly overhead at noon along the Tropic of Capricorn, at 23.4 degrees south latitude. This is the farthest south the Sun ever goes. Then it turns back north.`,
+      `## How short is the day in India?`,
+      `The day length on 21 December, with sunrise and sunset in IST, is:`,
+      [
+        `Chennai: about 11 h 21 min (6:26 AM to 5:47 PM)`,
+        `Mumbai: about 10 h 59 min (7:06 AM to 6:06 PM)`,
+        `Kolkata: about 10 h 45 min (6:11 AM to 4:56 PM)`,
+        `Ahmedabad: about 10 h 43 min (7:15 AM to 5:59 PM)`,
+        `Delhi: about 10 h 19 min (7:09 AM to 5:28 PM)`,
+        `Srinagar: about 9 h 52 min (7:32 AM to 5:25 PM)`
+      ],
+      `The further north you are, the bigger the change from summer. On 21 June 2026, Srinagar has about 14 h 25 min of daylight, which is around 4.5 hours more than now. Chennai has about 12 h 54 min, only about 1.5 hours more.`,
+      `Notice that Kolkata and Ahmedabad have almost the same day length, but their sunrises differ by about an hour. The whole country keeps one clock, IST, even though the two cities are about 16 degrees apart in longitude.`,
+      `## Why the earliest sunset is not on the shortest day`,
+      `Many people expect the earliest sunset and the latest sunrise to fall on the shortest day. They do not. In Delhi the earliest sunset is in early December, and the latest sunrise does not come until early January. The reason is that our clocks run on an even 24-hour day, while the real solar day, from one solar noon to the next, changes a little through the year. This is caused by Earth's slightly oval orbit and by its tilt, and the combined effect is called the equation of time. In December, solar noon drifts later by a few seconds every day, so sunsets start getting later before the solstice, and sunrises keep getting later after it.`,
+      `## Tilt, not distance, makes the seasons`,
+      `Earth's axis is tilted by about 23.4 degrees, and it keeps pointing in the same direction in space, toward Polaris, all year. In December the North Pole leans away from the Sun. Sunlight reaches the Northern Hemisphere at a shallower angle, so the same energy spreads over a bigger area, and the days are shorter. That is winter.`,
+      `A common myth says seasons come from Earth's distance from the Sun. In fact Earth is closest to the Sun in early January, at about 147 million km, and farthest in early July, at about 152 million km. We are nearly at our closest during Northern Hemisphere winter.`,
+      { src: `assets/images/blog/solstice-2026/tilt.png`, alt: `Earth seen from space with its axis tilted, the Northern Hemisphere leaning away from the Sun`, caption: `Earth's tilted axis, not its distance from the Sun, makes the seasons. Concept image.`, credit: `AI-generated illustration` },
+      `The low Sun also gives long shadows. At solar noon on 21 December in Ahmedabad, the Sun is only about 43.6 degrees above the southern horizon, and the noon shadows are the longest of the year.`,
+      { src: `assets/images/blog/solstice-2026/shadow.png`, alt: `A stick standing upright on open ground casting a long shadow in low winter sunlight`, caption: `Low winter sunlight makes the longest noon shadows of the year.`, credit: `AI-generated illustration` },
+      `## The Moon meets the Pleiades`,
+      `The Pleiades, also called M45 or the Seven Sisters, is an open star cluster in the constellation Taurus. It is about 430 to 444 light-years away and formed only about 100 to 125 million years ago, which is young for a star cluster. It has over a thousand stars, but under dark skies most people see only five to seven of them.`,
+      `In Indian astronomy the cluster is Krittika, the third of the 27 nakshatras. In Hindu tradition it is linked with the six celestial mothers who nurtured Kartikeya, also known as Murugan, and with the festival of Karthigai Deepam in southern India. These stories are traditional, not scientific, but they show how long people have watched this cluster.`,
+      { src: `assets/images/blog/solstice-2026/pleiades.png`, alt: `The Pleiades star cluster, bright blue-white stars with faint blue nebulosity`, caption: `The Pleiades (M45), also known as Krittika and the Seven Sisters.`, credit: `AI-generated illustration` },
+      `On 21 December a waxing gibbous Moon, about 92 per cent lit, passes close to the cluster. Its closest approach as seen from Earth's centre is at 5:23 PM IST, before it gets dark in India. So you will watch the Moon sit near the Pleiades through the evening. Look toward Taurus, high in the eastern sky after sunset. The bright orange star Aldebaran and the V-shaped Hyades cluster are close by.`,
+      `The bright Moon will wash out the fainter stars of the Pleiades. Expect to see the Moon clearly, and the cluster only as a faint smudge unless you shield the Moon or use binoculars.`,
+      `In some parts of the world the Moon will actually cover some of the stars, which is called an occultation. We could not verify whether this will be visible from any Indian city. Use a free planetarium app such as Stellarium, set to your own location, instead of expecting it.`,
+      `## How to watch`,
+      [
+        `Start after dark, from about 7:30 PM IST. The Moon and the cluster stay high in the sky through the evening.`,
+        `Block the Moon with your outstretched thumb, the edge of a building or a tree branch. This helps your eyes see the cluster.`,
+        `Use binoculars (7×50 or 10×50 is ideal). They show the cluster, which is about 2 degrees wide, and many more blue-white stars. Keep the Moon just outside the edge of the view to reduce glare.`,
+        `With a telescope, use your lowest-power, widest-field eyepiece. High magnification shows only a tiny part of the cluster.`,
+        `In north India and the Gangetic plain, fog and haze are common in late December. Choose an open rooftop or field outside the city, and watch between about 8 and 10:30 PM before the fog thickens. Western and peninsular India usually have clearer skies.`,
+        `Dress warmly and use a red-light torch to keep your night vision.`
+      ],
+      { src: `assets/images/blog/solstice-2026/binoculars.png`, alt: `Silhouetted people on a rooftop looking at the Moon through binoculars on a winter evening`, caption: `Binoculars show the Pleiades much better than the eye alone.`, credit: `AI-generated illustration` },
+      { src: `assets/images/blog/solstice-2026/globe.png`, alt: `A tilted classroom globe lit from one side by a torch in a dark room`, caption: `A torch and a tilted globe show why the days are short in winter.`, credit: `AI-generated illustration` },
+      `## Five simple activities`,
+      `These work for schools, families and community groups.`,
+      [
+        `Shadow stick at solar noon (ages 10 and above, 45 to 60 minutes): stand a 1 m stick upright on flat ground, and mark the tip of its shadow every 5 minutes around local solar noon. The shortest shadow gives the Sun's noon height, using tan θ = stick height divided by shadow length. Compare it with 90° minus your latitude minus 23.4° (about 43.6° in Ahmedabad). Watch only the shadow, and never look at the Sun.`,
+        `Torch and tilted globe (ages 7 and above, 20 to 30 minutes): in a dark room, shine a torch at a globe tilted about 23.5 degrees with the North Pole leaning away. See how the light slants over India, and how India spends less than half a turn in the light. Do not shine the torch into anyone's eyes.`,
+        `Day-length graph (ages 11 to 18, 30 to 40 minutes): plot the latitude of the six cities above against their day lengths for 21 December and 21 June. Ask why Kolkata and Ahmedabad have almost the same day length but different sunrise times.`,
+        `Binocular Pleiades count (ages 8 and above, 45 to 90 minutes): count the Pleiades stars you see with your eyes before and after blocking the Moon, then look through binoculars and sketch the cluster. Use red torches, and keep binocular straps around necks.`,
+        `Paper sundial (ages 12 and above, 45 minutes): build an equatorial sundial tilted at 90° minus your latitude, and compare its time with your watch. The difference comes from your longitude compared with India's standard meridian at 82.5° E, and from the equation of time. Never look at the Sun while aligning it.`
+      ],
+      `## Other sky events nearby`,
+      [
+        `Geminids: the shower is still active until about 20 December, but rates fall quickly after the peak, so do not expect a show on 21 December.`,
+        `Ursids: the peak is on 22 December at 22:00 UTC (3:30 AM IST on 23 December), but it is a weak shower of only about 1 to 4 meteors an hour, and the bright Moon will hide most of them.`,
+        `Full Moon: on 24 December at 01:28 UTC (6:58 AM IST).`
+      ],
+      `## Look up on 21 December`,
+      `The shortest day of the year, the longest shadows, and the Moon sitting beside one of the sky's best-known star clusters: all in one evening, with no ticket needed. If you take a photo or try an activity, share it with us on X at @SciInteresting.`
+    ],
+    references: [
+      { text: `timeanddate.com, Seasons: Equinoxes and Solstices (2026)`, url: `https://www.timeanddate.com/calendar/seasons.html?n=1440` },
+      { text: `timeanddate.com, December Solstice 2026: Longest and Shortest Day`, url: `https://www.timeanddate.com/calendar/december-solstice.html` },
+      { text: `timeanddate.com, Sky Guide for December 2026`, url: `https://www.timeanddate.com/news/astronomy/night-sky-december-2026` },
+      { text: `timeanddate.com, Sunrise and sunset in Delhi`, url: `https://www.timeanddate.com/sun/india/delhi?month=12` },
+      { text: `timeanddate.com, Sunrise and sunset in Ahmedabad`, url: `https://www.timeanddate.com/sun/india/ahmedabad?month=12` },
+      { text: `Star Walk, Where Are the Pleiades Now? Meet the Seven Sisters Star Cluster`, url: `https://starwalk.space/en/news/m45-pleiades-star-cluster` },
+      { text: `Astronomical Society of Edinburgh, Sky Diary December 2026`, url: `https://www.astronomyedinburgh.org/2026/11/24/sky-diary-december-2026/` },
+      { text: `Astronomy Magazine, December 2026: What's in the sky this month?`, url: `https://www.astronomy.com/observing/sky-this-month-december-2026/` },
+      { text: `NASA Science, NASA's TESS Spacecraft Triples Size of Pleiades Star Cluster`, url: `https://science.nasa.gov/missions/tess/nasas-tess-spacecraft-triples-size-of-pleiades-star-cluster/` },
+      { text: `NASA JPL Night Sky Network, Universe Discovery Guide: Pleiades Star Cluster`, url: `https://nightsky.jpl.nasa.gov/docs/DiscoveryMarch.pdf` },
+      { text: `Science Buddies, Why Are There Seasons?`, url: `https://www.sciencebuddies.org/science-fair-projects/project-ideas/Astro_p033/astronomy/why-are-there-seasons` }
+    ]
+  },
+  {
     id: `geminid-meteor-shower-2026`,
     sample: false,
     title: `Geminid meteor shower 2026: peak time, what to expect and how to watch`,
