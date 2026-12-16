@@ -11,6 +11,11 @@
       src: "assets/images/blog/geminid-2026/poster.png",
       alt: "Poster: A Night of Stars, Science & Discovery. Geminid Meteor Shower, 14 December 2026, 8:00 PM onwards, PM SHRI Jawahar Navodaya Vidyalaya, Samiti, Dehgam, Gujarat.",
       w: 1448, h: 1086
+    },
+    "winter-solstice-moon-pleiades-2026": {
+      src: "assets/images/blog/solstice-2026/poster.png",
+      alt: "Poster: Winter Solstice, 21 December 2026. Shortest day, longest night, beginning of winter. Tropic of Cancer Science Park, Salal Village, Sabarkantha, Gujarat.",
+      w: 1448, h: 1086
     }
   };
   function poster(p) {

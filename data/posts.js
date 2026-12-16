@@ -28,7 +28,7 @@ window.SITE_DATA.posts = [
     sample: false,
     title: `Winter solstice 2026 and the Moon meets the Pleiades: a guide for India`,
     author: `Interesting Sciences`,
-    date: `2026-12-13`,
+    date: `2026-12-16`,
     category: `Astronomy`,
     readingTime: `8 min read`,
     summary: `The shortest day of the year arrives on 21 to 22 December 2026, just as a bright Moon passes close to the Pleiades. Here is what is happening, how to watch from India, and five simple activities to try.`,
