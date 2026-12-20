@@ -7,6 +7,7 @@ window.SITE = {
   youtube: "https://www.youtube.com/@InterestingSciences",
   subscribe: "https://www.youtube.com/@InterestingSciences?sub_confirmation=1",
   x: "https://x.com/SciInteresting",
+  linkedin: "https://www.linkedin.com/company/interesting-sciences/",
   email: "sciencesinteresting@gmail.com",
   /* Paste your Google Form link between the quotes to switch on the Join Us button.
      Never put the WhatsApp invite link anywhere on the site. */
