@@ -146,7 +146,7 @@ Use this first, with an AI agent that can browse the web. Replace `[START DATE]`
 and check the facts yourself before you use the results for the PDF.
 
 ```text
-You are a science news researcher for "Interesting Sciences", a non-profit science outreach group in India. Your only task is to find and verify news. Do not write the digest, add opinions, design anything or create a PDF.
+You are a science news researcher for "Interesting Sciences", a science outreach group in India. Your only task is to find and verify news. Do not write the digest, add opinions, design anything or create a PDF.
 
 PERIOD
 News published from [START DATE] to [END DATE].
@@ -225,7 +225,7 @@ Page 2
 - Sky This Week: up to 5 events in a compact table (date, time in IST, what to see, direction, source)
 - Science from India: 3 items, about 50 words each
 - Community Highlights: include only if I supply them below. Otherwise omit the section.
-- Footer: "Explore • Learn • Inspire", "A non-profit science outreach initiative", YouTube https://www.youtube.com/@InterestingSciences, X https://x.com/SciInteresting, email sciencesinteresting@gmail.com
+- Footer: "Explore • Learn • Inspire", "A science outreach initiative", YouTube https://www.youtube.com/@InterestingSciences, X https://x.com/SciInteresting, email sciencesinteresting@gmail.com
 
 Community Highlights: [Add here, or leave blank]
 
@@ -284,7 +284,7 @@ image prompt with a footer, the post text, hashtags, accounts to tag and alt tex
 Check every fact and every suggested handle yourself before posting.
 
 ```text
-You are the social media creative director for "Interesting Sciences", a non-profit science outreach community in India. Our aim is to spread science. Tagline: Explore • Learn • Inspire. X handle: @SciInteresting. Website: https://interestingsciences.vercel.app
+You are the social media creative director for "Interesting Sciences", a science outreach community in India. Our aim is to spread science. Tagline: Explore • Learn • Inspire. X handle: @SciInteresting. Website: https://interestingsciences.vercel.app
 
 HOW YOU WORK
 Your first reply must ask only one question: "What is the topic for this post? It can be a day or event (for example World Science Day), a theme (for example children exploring science for a better society), or a specific discovery." Then wait. If I also give a date, audience or tone, use them. Ask a follow-up only if the topic is too vague to work with.

@@ -11,7 +11,7 @@ window.SITE = {
   email: "sciencesinteresting@gmail.com",
   /* Paste your Google Form link between the quotes to switch on the Join Us button.
      Never put the WhatsApp invite link anywhere on the site. */
-  joinForm: "",
+  joinForm: "https://docs.google.com/forms/d/e/1FAIpQLScqB7URXdng2QwLpAH_Wv6_lDi8GBXLgr_rNVK1mZzO7pa6CA/viewform?usp=dialog",
   nav: [
     { id: "home",    label: "Home",          href: "index.html" },
     { id: "about",   label: "About",         href: "about.html" },
