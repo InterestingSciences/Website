@@ -2,7 +2,7 @@
 window.SITE = {
   name: "Interesting Sciences",
   tagline: "Explore • Learn • Inspire",
-  statement: "A non-profit science outreach initiative",
+  statement: "A science outreach initiative",
   logo: "assets/images/logo.png",   /* replace this file with the real logo */
   youtube: "https://www.youtube.com/@InterestingSciences",
   subscribe: "https://www.youtube.com/@InterestingSciences?sub_confirmation=1",
